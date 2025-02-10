@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global body styles */
+body {
+  @apply font-source-code bg-primary text-white;
+}
+/* Base button style */
+.btn {
+  @apply text-white font-bold py-4 px-6 rounded-lg transition-all duration-300 ease-in-out focus:ring-4 focus:ring-opacity-50;
+}
+
+/* Secondary button with secondary color */
+.btn-primary {
+  @apply bg-secondary hover:bg-[#d10e3d] focus:ring-secondary;
+}
+
+/* Custom Scrollbar Styling */
+.custom-scrollbar {
+  @apply overflow-x-auto; /* You can apply more Tailwind utilities for your container */
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px; /* Width of the scrollbar */
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #6a0dad; /* Deep purple color */
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: #4b0082; /* Slightly darker shade for hover */
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background-color: rgba(0, 0, 0, 0.1); /* Slightly darker background for track */
+  border-radius: 10px;
+}
